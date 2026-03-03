@@ -395,7 +395,7 @@ Since you are already backend-oriented:
 
 | Day | Topic | Status | Notes |
 |-----|--------|--------|-------|
-| 1 | Intro | ⬜ | |
+| 1 | Intro | Pending | Just understood System Design is and how to learn it |
 | 2 | Client Server | ⬜ | |
 | 3 | DB Basics | ⬜ | |
 | 4 | Scaling | ⬜ | |
